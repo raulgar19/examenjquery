@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-light"
+      data-bs-theme="light"
+    >
+      <div class="container">
+        <img
+          src="data:image/png;base64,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"
+          class="img-fluid"
+          style="width: 100px; height: auto; margin-right: 10px"
+          alt="champions"
+        />
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="home.html">
+                Home
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="createPersonaje.html">
+                Crear Personaje
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="modificarPersonaje.html">
+                Modificar personaje
+              </a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="/"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Series
+              </a>
+              <ul class="dropdown-menu" id="seriesDropdown"></ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <br />
+
+    <div class="container">
+      <button id="botonVolver" class="btn btn-danger">Volver</button>
+      <table id="personajesTable" class="table table-dark">
+        <thead>
+          <tr>
+            <th>Personaje</th>
+            <th>Imagen</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <script src="js/jquery-3.7.1.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script>
+      let url = "https://apiseriespersonajes.azurewebsites.net/";
+
+      $(document).ready(function () {
+        loadSeries();
+        loadPersonajes();
+
+        $("#botonVolver").click(function () {
+          var urlParams = new window.URLSearchParams(window.location.search);
+          var idSerie = urlParams.get("id");
+          window.location.href = "detallesSerie.html?id=" + idSerie;
+        });
+      });
+
+      function loadPersonajes() {
+        var urlParams = new window.URLSearchParams(window.location.search);
+        var idSerie = urlParams.get("id");
+
+        var request = "/api/series/personajesserie/" + idSerie;
+
+        $.ajax({
+          url: url + request,
+          method: "GET",
+          success: function (data) {
+            console.log("Obteniendo personajes...");
+
+            data.forEach((personaje) => {
+              const tr = $("<tr>");
+              tr.append($("<td>").text(personaje.nombre));
+              tr.append(
+                $("<td>").html(
+                  $("<img>")
+                    .attr("src", personaje.imagen)
+                    .css({ width: "100px", height: "auto" })
+                )
+              );
+              $("#personajesTable tbody").append(tr);
+            });
+          },
+        });
+      }
+
+      function loadSeries() {
+        var request = "api/series";
+
+        $.ajax({
+          url: url + request,
+          method: "GET",
+          success: function (data) {
+            console.log("Obteniendo equipos...");
+
+            data.forEach((serie) => {
+              var li = $("<li>");
+              var a = $("<a>")
+                .addClass("dropdown-item")
+                .attr("href", "detallesSerie.html?id=" + serie.idSerie)
+                .text(serie.nombre);
+
+              li.append(a);
+              $("#seriesDropdown").append(li);
+            });
+          },
+        });
+      }
+    </script>
+  </body>
+</html>
